@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/Gth6aVUfzR"><img alt="Join us on Discord" src="https://img.shields.io/badge/Discord-Join%20us-E40C1C?logo=discord&logoColor=white&style=for-the-badge"></a>
-  <a href="https://x.com/spidderdev"><img alt="spidder on X" src="https://img.shields.io/badge/X-%40spidderdev-0B0B0D?logo=x&logoColor=white&style=for-the-badge"></a>
-  <a href="https://www.youtube.com/@spidderdev"><img alt="spidder on YouTube" src="https://img.shields.io/badge/YouTube-%40spidderdev-0B0B0D?logo=youtube&logoColor=white&style=for-the-badge"></a>
-  <a href="https://www.instagram.com/spidderdev"><img alt="spidder on Instagram" src="https://img.shields.io/badge/Instagram-%40spidderdev-0B0B0D?logo=instagram&logoColor=white&style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/company/spidderdev"><img alt="spidder on LinkedIn" src="https://img.shields.io/badge/LinkedIn-spidder-0B0B0D?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMyIvPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIiLz48cGF0aCBkPSJNOS42IDloNHYxLjdjLjYtMS4xIDItMiA0LTIgNCAwIDQuNyAyLjYgNC43IDZWMjFoLTQuMnYtNS41YzAtMS40IDAtMy4xLTEuOS0zLjFzLTIuMyAxLjUtMi4zIDNWMjFIOS42eiIvPjwvc3ZnPg%3D%3D&style=for-the-badge"></a>
+  <a href="https://discord.gg/Gth6aVUfzR"><img alt="spidder on Discord" title="spidder on Discord" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/discord.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/spidderdev"><img alt="spidder on X" title="spidder on X" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/x.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@spidderdev"><img alt="spidder on YouTube" title="spidder on YouTube" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/youtube.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/spidderdev"><img alt="spidder on Instagram" title="spidder on Instagram" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/instagram.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/spidderdev"><img alt="spidder on LinkedIn" title="spidder on LinkedIn" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/linkedin.svg" width="28" height="28"></a>
 </p>
 
 <p align="center">
