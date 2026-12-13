@@ -17,7 +17,8 @@
   <a href="https://x.com/spidderdev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/x-dark.svg"><img alt="spidder on X" title="spidder on X" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/x.svg" width="28" height="28"></picture></a> &nbsp;&nbsp;&nbsp;
   <a href="https://www.youtube.com/@spidderdev"><img alt="spidder on YouTube" title="spidder on YouTube" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/youtube.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/spidderdev"><img alt="spidder on Instagram" title="spidder on Instagram" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/instagram.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/company/spidderdev"><img alt="spidder on LinkedIn" title="spidder on LinkedIn" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/linkedin.svg" width="28" height="28"></a>
+  <a href="https://www.linkedin.com/company/spidderdev"><img alt="spidder on LinkedIn" title="spidder on LinkedIn" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/linkedin.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.reddit.com/r/spidder"><img alt="r/spidder on Reddit" title="r/spidder on Reddit" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/reddit.svg" width="28" height="28"></a>
 </p>
 
 <p align="center">
