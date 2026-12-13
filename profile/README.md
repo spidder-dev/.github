@@ -178,6 +178,7 @@ The [components' contributing guide](https://github.com/spidder-dev/components/b
 
 ## Community
 
+- 🕷️ **Chat with us:** [Discord](https://discord.gg/Gth6aVUfzR), for questions, help and what you're building
 - 💬 **Questions and ideas:** [Discussions](https://github.com/spidder-dev/components/discussions)
 - 🐛 **Bugs:** the issues of the repository they're in
 - 🔒 **Security problems:** report them privately, as each repository's `SECURITY.md` explains
