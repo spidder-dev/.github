@@ -16,7 +16,7 @@
 
 <p align="center">
   Software developer ·
-  <a href="mailto:spidder.dev@gmail.com">spidder.dev@gmail.com</a> ·
+  <a href="mailto:hello@spidder.in">hello@spidder.in</a> ·
   <a href="https://www.linkedin.com/in/raj-kumar-54225532a">LinkedIn</a> ·
   <a href="https://x.com/CodeHeistCoder">X</a>
 </p>
@@ -121,7 +121,7 @@ spidder is **pre-alpha** (v0.12) and not ready for production yet. Today it hand
 
 Hi, I'm **Rajkumar**. I started spidder because Python developers can build an API or a model in an afternoon, then have to learn a whole JavaScript stack just to put a page in front of it.
 Using spidder at work, want to collaborate, or just want to say hi? Email
-[spidder.dev@gmail.com](mailto:spidder.dev@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/raj-kumar-54225532a).
+[hello@spidder.in](mailto:hello@spidder.in) or message me on [LinkedIn](https://www.linkedin.com/in/raj-kumar-54225532a).
 
 <br>
 
