@@ -12,8 +12,10 @@
   No JavaScript to write. No Python server to run.
 </p>
 
+<h3 align="center">Built in India by <a href="https://github.com/TheCodeHeist-Coder">Rajkumar</a>, founder of spidder</h3>
+
 <p align="center">
-  Built in India by <b><a href="https://github.com/TheCodeHeist-Coder">Rajkumar</a></b>, founder of spidder and a software developer<br>
+  Software developer ·
   <a href="mailto:thecodeheist01@gmail.com">thecodeheist01@gmail.com</a> ·
   <a href="https://www.linkedin.com/in/raj-kumar-54225532a">LinkedIn</a> ·
   <a href="https://x.com/CodeHeistCoder">X</a>
