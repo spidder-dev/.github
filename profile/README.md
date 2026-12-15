@@ -1,61 +1,135 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/logo-dark.svg">
-    <img alt="spidder" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/logo-light.svg" width="420">
+    <img alt="spidder" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/logo-light.svg" width="380">
   </picture>
 </p>
 
 <h2 align="center">Web UIs in Python. Updated surgically.</h2>
 
 <p align="center">
-  Write Python. Ship a static site.<br>
-  No JavaScript to write, no Python server to run.
+  spidder compiles Python components into a small static site.<br>
+  No JavaScript to write. No Python server to run.
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/Gth6aVUfzR"><img alt="spidder on Discord" title="spidder on Discord" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/discord.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/spidderdev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/x-dark.svg"><img alt="spidder on X" title="spidder on X" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/x.svg" width="28" height="28"></picture></a> &nbsp;&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@spidderdev"><img alt="spidder on YouTube" title="spidder on YouTube" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/youtube.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/spidderdev"><img alt="spidder on Instagram" title="spidder on Instagram" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/instagram.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/company/spidderdev"><img alt="spidder on LinkedIn" title="spidder on LinkedIn" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/linkedin.svg" width="28" height="28"></a> &nbsp;&nbsp;&nbsp;
-  <a href="https://www.reddit.com/r/spidder"><img alt="r/spidder on Reddit" title="r/spidder on Reddit" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/reddit.svg" width="28" height="28"></a>
+  Built in India by <b><a href="https://github.com/TheCodeHeist-Coder">Rajkumar</a></b>, founder of spidder and a software developer<br>
+  <a href="mailto:thecodeheist01@gmail.com">thecodeheist01@gmail.com</a> ·
+  <a href="https://www.linkedin.com/in/raj-kumar-54225532a">LinkedIn</a> ·
+  <a href="https://x.com/CodeHeistCoder">X</a>
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/project/spidder/"><img alt="spidder on PyPI" src="https://img.shields.io/pypi/v/spidder?color=E40C1C&label=spidder"></a>
-  <a href="https://pypi.org/project/spidder-ui/"><img alt="spidder-ui on PyPI" src="https://img.shields.io/pypi/v/spidder-ui?color=E40C1C&label=spidder-ui"></a>
+  <a href="https://spidder.in"><b>Website</b></a> ·
+  <a href="https://spidder.in/docs/learn"><b>Learn</b></a> ·
+  <a href="https://spidder.in/docs">Docs</a> ·
+  <a href="https://spidder.in/examples">Examples</a> ·
+  <a href="https://spidder.in/components">Components</a> ·
+  <a href="https://discord.gg/Gth6aVUfzR">Discord</a>
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/spidder/"><img alt="spidder on PyPI" src="https://img.shields.io/pypi/v/spidder?color=E40C1C&label=pypi"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=spidder.spidder"><img alt="VS Code extension" src="https://img.shields.io/badge/VS%20Code-extension-0B0B0D"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-0B0B0D">
+  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-0B0B0D">
   <img alt="Pre-alpha" src="https://img.shields.io/badge/status-pre--alpha-E40C1C">
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/hero-dark.webp">
-    <img alt="The spidder website: 'Web UIs in Python. Updated surgically.', with pip install spidder and a live counter compiled from Python" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/hero-light.webp" width="860">
-  </picture>
-</p>
+## Python in, a fast web page out
 
-## Get started
+```python
+from spidder import component, state, div, h1, button
+
+
+@component
+def Counter():
+    count, set_count = state(0)
+
+    return div(
+        h1(f"Clicks: {count}"),
+        button("Increment", on_click=lambda: set_count(count + 1)),
+    )
+```
+
+spidder works out at build time which part of the page each value feeds, and you can ask it:
+
+```
+$ spidder explain counter.py
+Counter (line 5)
+  count  state, line 6
+    → text in <h1>                             line 9
+
+1 component · 1 live value · 1 wire
+3 elements and 1 text node are built once and never written again.
+```
+
+When `count` changes, spidder writes that one text node. Nothing re-renders, there is no virtual DOM, and no Python runs in the browser. The whole counter page is 2.3 KB of gzipped JavaScript, runtime included.
+
+## Try it in a minute
 
 ```sh
 pip install spidder
 spidder new myapp && cd myapp
-spidder dev        # http://127.0.0.1:8000
+spidder dev        # http://127.0.0.1:8000, with live reload
 spidder build      # dist/: ready for any static host
 ```
+
+No Node.js, no `node_modules`, no config. Already have a backend?
+`spidder dev --api http://127.0.0.1:5000` forwards `/api/...` to your FastAPI, Django or Flask server.
+
+## Why spidder
+
+- **Static output.** `spidder build` makes a folder you can put on GitHub Pages, Netlify or Cloudflare Pages. A new project's whole app is 4.5 KB of gzipped JavaScript.
+- **Errors that point at your Python.** Python that spidder doesn't support is refused at build time, with the file, line and column. Where Python and JavaScript disagree, spidder follows Python, checked against CPython itself.
+- **Tests in Python.** `spidder test` clicks, types and checks your components in a real browser on your machine.
+- **Your editor knows spidder.** The VS Code extension (also on Open VSX for Cursor) underlines errors as you save, previews your app beside the code and runs your tests with a click.
+- **Components included.** `spidder.ui` has buttons, forms, tabs, dialogs, menus, tables and more, built for keyboards and screen readers.
+
+## How it compares
+
+| | spidder | Streamlit, NiceGUI, Reflex |
+|---|---|---|
+| What runs the UI | Compiled JavaScript in the browser | A Python server connected to the page |
+| Hosting | Any static host | A server that stays running |
+| Python in the UI | A checked subset of Python | Full Python |
+
+Pick spidder for a fast front end that is cheap to host. Pick the others when your UI code must run full Python directly: with spidder, `pandas` and models run on your server and the UI calls them.
 
 ## Repositories
 
 | Repository | What it is |
 |---|---|
-| **[components](https://github.com/spidder-dev/components)** | The component library, `spidder-ui`. One Python file per component. **The best place to contribute.** |
+| **[spidder](https://github.com/spidder-dev/spidder)** | The compiler and the `spidder` command, written in Rust and installed with `pip`. |
+| **[components](https://github.com/spidder-dev/components)** | `spidder-ui`, the component library. One Python file per component. **The best place to start contributing.** |
+| **[vscode](https://github.com/spidder-dev/vscode)** | The editor extension for VS Code, Cursor and VSCodium. |
 | **[spidder-info](https://github.com/spidder-dev/spidder-info)** | The website: docs, the Learn tutorial, components and examples. |
-| **spidder** | The compiler, on [PyPI](https://pypi.org/project/spidder/). Its repository opens soon. |
 
-## Contribute
+## Status
 
-Pick a [good first issue](https://github.com/spidder-dev/components/labels/good%20first%20issue), ask to be assigned, then send a pull request. The [contributing guide](https://github.com/spidder-dev/components/blob/main/CONTRIBUTING.md) explains the rest, and everyone follows the [Code of Conduct](https://github.com/spidder-dev/.github/blob/main/CODE_OF_CONDUCT.md).
+spidder is **pre-alpha** (v0.12) and not ready for production yet. Today it handles components, state, lists, forms, pages, data fetching, file uploads and tests. See the [changelog](https://github.com/spidder-dev/spidder/blob/main/CHANGELOG.md) for each release and the [roadmap](https://spidder.in/#roadmap) for what's next.
+
+## Get involved
+
+- ⭐ **Star [spidder](https://github.com/spidder-dev/spidder)** to follow along.
+- 💬 **Ask anything on [Discord](https://discord.gg/Gth6aVUfzR).** Questions and rough edges help most at this stage.
+- 🛠️ **Pick a [good first issue](https://github.com/spidder-dev/components/labels/good%20first%20issue)**, ask to be assigned, and send a pull request. The [contributing guide](https://github.com/spidder-dev/components/blob/main/CONTRIBUTING.md) explains the rest, and everyone follows the [Code of Conduct](https://github.com/spidder-dev/.github/blob/main/CODE_OF_CONDUCT.md).
+
+## Who's building this
+
+Hi, I'm **Rajkumar**. I started spidder because Python developers can build an API or a model in an afternoon, then have to learn a whole JavaScript stack just to put a page in front of it.
+Using spidder at work, want to collaborate, or just want to say hi? Email
+[thecodeheist01@gmail.com](mailto:thecodeheist01@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/raj-kumar-54225532a).
 
 <br>
+
+<p align="center">
+  <a href="https://discord.gg/Gth6aVUfzR"><img alt="spidder on Discord" title="spidder on Discord" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/discord.svg" width="24" height="24"></a> &nbsp;&nbsp;
+  <a href="https://x.com/spidderdev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/x-dark.svg"><img alt="spidder on X" title="spidder on X" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/x.svg" width="24" height="24"></picture></a> &nbsp;&nbsp;
+  <a href="https://www.youtube.com/@spidderdev"><img alt="spidder on YouTube" title="spidder on YouTube" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/youtube.svg" width="24" height="24"></a> &nbsp;&nbsp;
+  <a href="https://www.instagram.com/spidderdev"><img alt="spidder on Instagram" title="spidder on Instagram" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/instagram.svg" width="24" height="24"></a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/spidderdev"><img alt="spidder on LinkedIn" title="spidder on LinkedIn" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/linkedin.svg" width="24" height="24"></a> &nbsp;&nbsp;
+  <a href="https://www.reddit.com/r/spidder"><img alt="r/spidder on Reddit" title="r/spidder on Reddit" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/social/reddit.svg" width="24" height="24"></a>
+</p>
 
 <p align="center"><sub>Made with care in India 🕷️</sub></p>
