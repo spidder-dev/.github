@@ -16,17 +16,17 @@
 
 <p align="center">
   Software developer ·
-  <a href="mailto:thecodeheist01@gmail.com">thecodeheist01@gmail.com</a> ·
+  <a href="mailto:spidder.dev@gmail.com">spidder.dev@gmail.com</a> ·
   <a href="https://www.linkedin.com/in/raj-kumar-54225532a">LinkedIn</a> ·
   <a href="https://x.com/CodeHeistCoder">X</a>
 </p>
 
 <p align="center">
-  <a href="https://spidder.in"><b>Website</b></a> ·
-  <a href="https://spidder.in/docs/learn"><b>Learn</b></a> ·
-  <a href="https://spidder.in/docs">Docs</a> ·
-  <a href="https://spidder.in/examples">Examples</a> ·
-  <a href="https://spidder.in/components">Components</a> ·
+  <a href="https://spidder.in/?utm_source=github"><b>Website</b></a> ·
+  <a href="https://spidder.in/docs/learn?utm_source=github"><b>Learn</b></a> ·
+  <a href="https://spidder.in/docs?utm_source=github">Docs</a> ·
+  <a href="https://spidder.in/examples?utm_source=github">Examples</a> ·
+  <a href="https://spidder.in/components?utm_source=github">Components</a> ·
   <a href="https://discord.gg/Gth6aVUfzR">Discord</a>
 </p>
 
@@ -109,7 +109,7 @@ Pick spidder for a fast front end that is cheap to host. Pick the others when yo
 
 ## Status
 
-spidder is **pre-alpha** (v0.12) and not ready for production yet. Today it handles components, state, lists, forms, pages, data fetching, file uploads and tests. See the [changelog](https://github.com/spidder-dev/spidder/blob/main/CHANGELOG.md) for each release and the [roadmap](https://spidder.in/#roadmap) for what's next.
+spidder is **pre-alpha** (v0.12) and not ready for production yet. Today it handles components, state, lists, forms, pages, data fetching, file uploads and tests. See the [changelog](https://github.com/spidder-dev/spidder/blob/main/CHANGELOG.md) for each release and the [roadmap](https://spidder.in/?utm_source=github#roadmap) for what's next.
 
 ## Get involved
 
@@ -121,7 +121,7 @@ spidder is **pre-alpha** (v0.12) and not ready for production yet. Today it hand
 
 Hi, I'm **Rajkumar**. I started spidder because Python developers can build an API or a model in an afternoon, then have to learn a whole JavaScript stack just to put a page in front of it.
 Using spidder at work, want to collaborate, or just want to say hi? Email
-[thecodeheist01@gmail.com](mailto:thecodeheist01@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/raj-kumar-54225532a).
+[spidder.dev@gmail.com](mailto:spidder.dev@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/raj-kumar-54225532a).
 
 <br>
 
