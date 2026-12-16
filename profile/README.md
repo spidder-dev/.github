@@ -68,6 +68,10 @@ Counter (line 5)
 
 When `count` changes, spidder writes that one text node. Nothing re-renders, there is no virtual DOM, and no Python runs in the browser. The whole counter page is 2.3 KB of gzipped JavaScript, runtime included.
 
+<p align="center">
+  <img alt="Animated diagram of how spidder works. At build time, the spidder command compiles app.py in four stages: parse, analyse (where every decision is made), the IR, and codegen to JavaScript; spidder explain reads the same IR, spidder dev serves the result with live reload, and spidder build writes one minified bundle with Tailwind CSS. In the browser, the component body runs once and wires each live value to the node that shows it, so a click updates the signal, re-runs its one effect, and writes exactly one text node." src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/how-it-works-animated.svg" width="900">
+</p>
+
 ## Try it in a minute
 
 ```sh
