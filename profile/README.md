@@ -38,6 +38,12 @@
   <img alt="Pre-alpha" src="https://img.shields.io/badge/status-pre--alpha-E40C1C">
 </p>
 
+<p align="center">
+  <a href="https://youtu.be/Yg49TKp4JcU"><img alt="Watch the 4-minute introduction to spidder on YouTube" src="https://raw.githubusercontent.com/spidder-dev/.github/main/profile/assets/launch-video.jpg" width="640"></a>
+  <br>
+  <sub><a href="https://youtu.be/Yg49TKp4JcU">▶ Watch the 4-minute introduction</a></sub>
+</p>
+
 ## Python in, a fast web page out
 
 ```python
