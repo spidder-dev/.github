@@ -8,7 +8,8 @@
 <h2 align="center">Web UIs in Python. Updated surgically.</h2>
 
 <p align="center">
-  spidder compiles Python components into a small static site.<br>
+  spidder is a Python frontend framework: build web UIs in pure Python.<br>
+  It compiles your components into a small static site.<br>
   No JavaScript to write. No Python server to run.
 </p>
 
